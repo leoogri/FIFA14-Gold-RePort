@@ -21,3 +21,5 @@ This is a unified launcher and custom online server hub for **FIFA 14** supporti
 ### Project Status
 * Repository initialized from mobile to reserve the project. Source code for the launcher and compiled builds will be uploaded once I get my PC ready.
 * 
+* **Global & China ROM Support:** Works worldwide (including Chinese ROM devices running HarmonyOS, HyperOS, or ColorOS without Google Services). Not available in sanctioned regions (such as North Korea) due to GitHub compliance and network restrictions.
+* 
